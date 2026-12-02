@@ -1,818 +1,818 @@
 {
- "asOf": "2026-11-30",
- "basis": "official",
+ "asOf": "2026-12-02",
+ "basis": "computed",
  "source": "Schwab Asset Management SCHD_FundHoldings CSV",
  "official": {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-01",
   "source": "Schwab Asset Management SCHD_FundHoldings CSV"
  },
  "items": [
   {
    "symbol": "PG",
-   "weight": 4.60948,
+   "weight": 4.61149,
    "name": "PROCTER & GAMBLE",
    "sector": "Consumer Staples",
-   "shares": 32827993.0,
-   "officialWeight": 4.60948
+   "shares": 32903359.0,
+   "officialWeight": 4.602735
   },
   {
    "symbol": "TXN",
-   "weight": 4.392403,
+   "weight": 4.426663,
    "name": "TEXAS INSTRUMENT",
    "sector": "Information Technology",
-   "shares": 19021711.0,
-   "officialWeight": 4.392403
+   "shares": 19065361.0,
+   "officialWeight": 4.57366
   },
   {
    "symbol": "HD",
-   "weight": 4.388993,
+   "weight": 4.376981,
    "name": "HOME DEPOT",
    "sector": "Consumer Discretionary",
-   "shares": 15216682.0,
-   "officialWeight": 4.388993
-  },
-  {
-   "symbol": "KO",
-   "weight": 4.278038,
-   "name": "COCA-COLA",
-   "sector": "Consumer Staples",
-   "shares": 54926632.0,
-   "officialWeight": 4.278038
+   "shares": 15251776.0,
+   "officialWeight": 4.406441
   },
   {
    "symbol": "AMGN",
-   "weight": 4.145061,
+   "weight": 4.253627,
    "name": "AMGEN INC",
    "sector": "Health Care",
-   "shares": 10944571.0,
-   "officialWeight": 4.145061
+   "shares": 10969766.0,
+   "officialWeight": 4.16262
   },
   {
-   "symbol": "PEP",
-   "weight": 3.981461,
-   "name": "PEPSICO",
+   "symbol": "KO",
+   "weight": 4.23388,
+   "name": "COCA-COLA",
    "sector": "Consumer Staples",
-   "shares": 34491450.0,
-   "officialWeight": 3.981461
+   "shares": 55052716.0,
+   "officialWeight": 4.207373
   },
   {
    "symbol": "COP",
-   "weight": 3.966308,
+   "weight": 4.01507,
    "name": "CONOCOPHILLIPS",
    "sector": "Energy",
-   "shares": 35280722.0,
-   "officialWeight": 3.966308
-  },
-  {
-   "symbol": "QCOM",
-   "weight": 3.95251,
-   "name": "QUALCOMM",
-   "sector": "Information Technology",
-   "shares": 28516825.0,
-   "officialWeight": 3.95251
+   "shares": 35361751.0,
+   "officialWeight": 4.025859
   },
   {
    "symbol": "CVX",
-   "weight": 3.938557,
+   "weight": 3.995665,
    "name": "CHEVRON",
    "sector": "Energy",
-   "shares": 22885471.0,
-   "officialWeight": 3.938557
+   "shares": 22938170.0,
+   "officialWeight": 3.98453
+  },
+  {
+   "symbol": "PEP",
+   "weight": 3.979806,
+   "name": "PEPSICO",
+   "sector": "Consumer Staples",
+   "shares": 34570549.0,
+   "officialWeight": 3.971767
+  },
+  {
+   "symbol": "QCOM",
+   "weight": 3.881809,
+   "name": "QUALCOMM",
+   "sector": "Information Technology",
+   "shares": 28582314.0,
+   "officialWeight": 3.966901
   },
   {
    "symbol": "ABT",
-   "weight": 3.783649,
+   "weight": 3.768633,
    "name": "ABBOTT LABORATORIES",
    "sector": "Health Care",
-   "shares": 43873449.0,
-   "officialWeight": 3.783649
+   "shares": 43974359.0,
+   "officialWeight": 3.749426
   },
   {
    "symbol": "VZ",
-   "weight": 3.702006,
+   "weight": 3.701692,
    "name": "VERIZON COMMUNICATIONS INC",
    "sector": "Communication Services",
-   "shares": 96510232.0,
-   "officialWeight": 3.702006
+   "shares": 96731454.0,
+   "officialWeight": 3.681378
   },
   {
    "symbol": "MRK",
-   "weight": 3.688668,
+   "weight": 3.68976,
    "name": "MERCK & CO",
    "sector": "Health Care",
-   "shares": 31961728.0,
-   "officialWeight": 3.688668
+   "shares": 32035377.0,
+   "officialWeight": 3.675815
   },
   {
    "symbol": "UNH",
-   "weight": 3.496273,
+   "weight": 3.500195,
    "name": "UNITEDHEALTH GROUP",
    "sector": "Health Care",
-   "shares": 12127076.0,
-   "officialWeight": 3.496273
+   "shares": 12154962.0,
+   "officialWeight": 3.465471
   },
   {
    "symbol": "ACN",
-   "weight": 3.477461,
+   "weight": 3.376535,
    "name": "ACCENTURE PLC CLASS A",
    "sector": "Information Technology",
-   "shares": 17971536.0,
-   "officialWeight": 3.477461
+   "shares": 18012737.0,
+   "officialWeight": 3.33475
   },
   {
    "symbol": "MO",
-   "weight": 3.042649,
+   "weight": 3.063021,
    "name": "ALTRIA GROUP",
    "sector": "Consumer Staples",
-   "shares": 49037252.0,
-   "officialWeight": 3.042649
+   "shares": 49149526.0,
+   "officialWeight": 3.023205
   },
   {
    "symbol": "BMY",
-   "weight": 3.026815,
+   "weight": 3.035344,
    "name": "BRISTOL MYERS SQUIBB",
    "sector": "Health Care",
-   "shares": 59990553.0,
-   "officialWeight": 3.026815
+   "shares": 60128040.0,
+   "officialWeight": 3.01542
   },
   {
    "symbol": "ADP",
-   "weight": 2.984939,
+   "weight": 2.987409,
    "name": "AUTOMATIC DATA PROCESSING",
    "sector": "Industrials",
-   "shares": 11666548.0,
-   "officialWeight": 2.984939
+   "shares": 11693539.0,
+   "officialWeight": 2.970856
   },
   {
    "symbol": "LMT",
-   "weight": 2.956659,
+   "weight": 2.919777,
    "name": "LOCKHEED MARTIN",
    "sector": "Industrials",
-   "shares": 5964128.0,
-   "officialWeight": 2.956659
+   "shares": 5978154.0,
+   "officialWeight": 2.913211
   },
   {
    "symbol": "BX",
-   "weight": 2.178119,
+   "weight": 2.192679,
    "name": "BLACKSTONE",
    "sector": "Financials",
-   "shares": 22044155.0,
-   "officialWeight": 2.178119
+   "shares": 22094882.0,
+   "officialWeight": 2.170478
   },
   {
    "symbol": "CMCSA",
-   "weight": 2.160139,
+   "weight": 2.139508,
    "name": "COMCAST CLASS A",
    "sector": "Communication Services",
-   "shares": 103939314.0,
-   "officialWeight": 2.160139
+   "shares": 104177400.0,
+   "officialWeight": 2.147575
   },
   {
    "symbol": "UPS",
-   "weight": 2.029018,
+   "weight": 2.088762,
    "name": "UNITED PARCEL SERVICE INC CLASS B",
    "sector": "Industrials",
-   "shares": 22006973.0,
-   "officialWeight": 2.029018
+   "shares": 22057366.0,
+   "officialWeight": 2.068139
   },
   {
    "symbol": "EOG",
-   "weight": 1.894843,
+   "weight": 1.920313,
    "name": "EOG RESOURCES",
    "sector": "Energy",
-   "shares": 15404277.0,
-   "officialWeight": 1.894843
+   "shares": 15439691.0,
+   "officialWeight": 1.916603
   },
   {
    "symbol": "TGT",
-   "weight": 1.851556,
+   "weight": 1.868511,
    "name": "TARGET CORP",
    "sector": "Consumer Staples",
-   "shares": 13338418.0,
-   "officialWeight": 1.851556
+   "shares": 13369236.0,
+   "officialWeight": 1.86213
   },
   {
    "symbol": "SLB",
-   "weight": 1.748688,
+   "weight": 1.738798,
    "name": "SLB",
    "sector": "Energy",
-   "shares": 43586056.0,
-   "officialWeight": 1.748688
+   "shares": 43686231.0,
+   "officialWeight": 1.761359
   },
   {
    "symbol": "FAST",
-   "weight": 1.446141,
+   "weight": 1.454835,
    "name": "FASTENAL",
    "sector": "Industrials",
-   "shares": 33699362.0,
-   "officialWeight": 1.446141
+   "shares": 33776955.0,
+   "officialWeight": 1.46923
   },
   {
    "symbol": "OKE",
-   "weight": 1.321024,
+   "weight": 1.378578,
    "name": "ONEOK",
    "sector": "Energy",
-   "shares": 18512280.0,
-   "officialWeight": 1.321024
+   "shares": 18555106.0,
+   "officialWeight": 1.356802
   },
   {
    "symbol": "DVN",
-   "weight": 1.152088,
+   "weight": 1.174523,
    "name": "DEVON ENERGY",
    "sector": "Energy",
-   "shares": 32304452.0,
-   "officialWeight": 1.152088
-  },
-  {
-   "symbol": "F",
-   "weight": 1.149531,
-   "name": "FORD MOTOR",
-   "sector": "Consumer Discretionary",
-   "shares": 115027193.0,
-   "officialWeight": 1.149531
+   "shares": 32378837.0,
+   "officialWeight": 1.171441
   },
   {
    "symbol": "FITB",
-   "weight": 1.110493,
+   "weight": 1.098513,
    "name": "FIFTH THIRD BANCORP",
    "sector": "Financials",
-   "shares": 26633538.0,
-   "officialWeight": 1.110493
+   "shares": 26694695.0,
+   "officialWeight": 1.099732
+  },
+  {
+   "symbol": "F",
+   "weight": 1.096725,
+   "name": "FORD MOTOR",
+   "sector": "Consumer Discretionary",
+   "shares": 115290760.0,
+   "officialWeight": 1.155053
   },
   {
    "symbol": "PAYX",
-   "weight": 0.87992,
+   "weight": 0.880756,
    "name": "PAYCHEX",
    "sector": "Industrials",
-   "shares": 9400519.0,
-   "officialWeight": 0.87992
+   "shares": 9422611.0,
+   "officialWeight": 0.875895
   },
   {
    "symbol": "KMB",
-   "weight": 0.854763,
+   "weight": 0.85549,
    "name": "KIMBERLY CLARK",
    "sector": "Consumer Staples",
-   "shares": 9767084.0,
-   "officialWeight": 0.854763
+   "shares": 9789566.0,
+   "officialWeight": 0.855315
   },
   {
    "symbol": "ADM",
-   "weight": 0.769875,
+   "weight": 0.776146,
    "name": "ARCHER DANIELS MIDLAND",
    "sector": "Consumer Staples",
-   "shares": 14154144.0,
-   "officialWeight": 0.769875
+   "shares": 14186652.0,
+   "officialWeight": 0.782872
   },
   {
    "symbol": "ARES",
-   "weight": 0.736186,
+   "weight": 0.732521,
    "name": "ARES MANAGEMENT CLASS A",
    "sector": "Financials",
-   "shares": 6576945.0,
-   "officialWeight": 0.736186
+   "shares": 6592250.0,
+   "officialWeight": 0.734645
   },
   {
    "symbol": "CINF",
-   "weight": 0.694768,
+   "weight": 0.690206,
    "name": "CINCINNATI FINANCIAL",
    "sector": "Financials",
-   "shares": 4506881.0,
-   "officialWeight": 0.694768
+   "shares": 4517621.0,
+   "officialWeight": 0.69077
   },
   {
    "symbol": "DRI",
-   "weight": 0.661104,
+   "weight": 0.659857,
    "name": "DARDEN RESTAURANTS",
    "sector": "Consumer Discretionary",
-   "shares": 3333922.0,
-   "officialWeight": 0.661104
+   "shares": 3342076.0,
+   "officialWeight": 0.661125
   },
   {
    "symbol": "HSY",
-   "weight": 0.621065,
+   "weight": 0.624578,
    "name": "HERSHEY FOODS",
    "sector": "Consumer Staples",
-   "shares": 4296443.0,
-   "officialWeight": 0.621065
+   "shares": 4306689.0,
+   "officialWeight": 0.615266
   },
   {
    "symbol": "RF",
-   "weight": 0.563437,
+   "weight": 0.550858,
    "name": "REGIONS FINANCIAL",
    "sector": "Financials",
-   "shares": 25019418.0,
-   "officialWeight": 0.563437
+   "shares": 25076855.0,
+   "officialWeight": 0.55182
   },
   {
    "symbol": "TROW",
-   "weight": 0.535229,
+   "weight": 0.530449,
    "name": "T ROWE PRICE GROUP",
    "sector": "Financials",
-   "shares": 6264056.0,
-   "officialWeight": 0.535229
+   "shares": 6278954.0,
+   "officialWeight": 0.53496
   },
   {
    "symbol": "PFG",
-   "weight": 0.51092,
+   "weight": 0.505746,
    "name": "PRINCIPAL FINANCIAL GROUP INC",
    "sector": "Financials",
-   "shares": 5721863.0,
-   "officialWeight": 0.51092
-  },
-  {
-   "symbol": "BR",
-   "weight": 0.502097,
-   "name": "BROADRIDGE FINANCIAL SOLUTIONS INC",
-   "sector": "Industrials",
-   "shares": 3348567.0,
-   "officialWeight": 0.502097
+   "shares": 5735043.0,
+   "officialWeight": 0.512544
   },
   {
    "symbol": "BBY",
-   "weight": 0.485315,
+   "weight": 0.492291,
    "name": "BEST BUY",
    "sector": "Consumer Discretionary",
-   "shares": 5818086.0,
-   "officialWeight": 0.485315
+   "shares": 5831718.0,
+   "officialWeight": 0.49126
+  },
+  {
+   "symbol": "BR",
+   "weight": 0.490177,
+   "name": "BROADRIDGE FINANCIAL SOLUTIONS INC",
+   "sector": "Industrials",
+   "shares": 3356273.0,
+   "officialWeight": 0.493079
   },
   {
    "symbol": "SNA",
-   "weight": 0.442198,
+   "weight": 0.43998,
    "name": "SNAP ON INC",
    "sector": "Industrials",
-   "shares": 1518572.0,
-   "officialWeight": 0.442198
+   "shares": 1522534.0,
+   "officialWeight": 0.445551
   },
   {
    "symbol": "GIS",
-   "weight": 0.438396,
+   "weight": 0.434722,
    "name": "GENERAL MILLS INC",
    "sector": "Consumer Staples",
-   "shares": 15702650.0,
-   "officialWeight": 0.438396
+   "shares": 15739064.0,
+   "officialWeight": 0.430046
   },
   {
    "symbol": "EWBC",
-   "weight": 0.406575,
+   "weight": 0.406116,
    "name": "EAST WEST BANCORP",
    "sector": "Financials",
-   "shares": 4023265.0,
-   "officialWeight": 0.406575
+   "shares": 4033055.0,
+   "officialWeight": 0.40914
   },
   {
    "symbol": "APA",
-   "weight": 0.390711,
+   "weight": 0.397976,
    "name": "APA",
    "sector": "Energy",
-   "shares": 10290255.0,
-   "officialWeight": 0.390711
+   "shares": 10316195.0,
+   "officialWeight": 0.399322
   },
   {
    "symbol": "DINO",
-   "weight": 0.329343,
+   "weight": 0.334517,
    "name": "HF SINCLAIR",
    "sector": "Energy",
-   "shares": 4543429.0,
-   "officialWeight": 0.329343
+   "shares": 4552803.0,
+   "officialWeight": 0.341244
   },
   {
    "symbol": "FNF",
-   "weight": 0.271317,
+   "weight": 0.273658,
    "name": "FIDELITY NATIONAL FINANCIAL INC",
    "sector": "Financials",
-   "shares": 7488391.0,
-   "officialWeight": 0.271317
+   "shares": 7497486.0,
+   "officialWeight": 0.275521
   },
   {
    "symbol": "WSO",
-   "weight": 0.261353,
+   "weight": 0.259827,
    "name": "WATSCO",
    "sector": "Industrials",
-   "shares": 1045103.0,
-   "officialWeight": 0.261353
+   "shares": 1048365.0,
+   "officialWeight": 0.257285
   },
   {
    "symbol": "AFG",
-   "weight": 0.260793,
+   "weight": 0.258462,
    "name": "AMERICAN FINANCIAL GROUP",
    "sector": "Financials",
-   "shares": 2021668.0,
-   "officialWeight": 0.260793
+   "shares": 2025873.0,
+   "officialWeight": 0.260196
   },
   {
    "symbol": "BAH",
-   "weight": 0.250541,
+   "weight": 0.250847,
    "name": "BOOZ ALLEN HAMILTON HOLDING CLASS",
    "sector": "Industrials",
-   "shares": 3534699.0,
-   "officialWeight": 0.250541
+   "shares": 3538949.0,
+   "officialWeight": 0.250547
   },
   {
    "symbol": "ORI",
-   "weight": 0.214202,
+   "weight": 0.212092,
    "name": "OLD REPUBLIC INTERNATIONAL",
    "sector": "Financials",
-   "shares": 6518108.0,
-   "officialWeight": 0.214202
+   "shares": 6541057.0,
+   "officialWeight": 0.212342
   },
   {
    "symbol": "COLB",
-   "weight": 0.195052,
+   "weight": 0.191584,
    "name": "COLUMBIA BANKING SYSTEM INC",
    "sector": "Financials",
-   "shares": 8299265.0,
-   "officialWeight": 0.195052
+   "shares": 8330599.0,
+   "officialWeight": 0.193071
   },
   {
    "symbol": "ALV",
-   "weight": 0.18947,
+   "weight": 0.188321,
    "name": "AUTOLIV",
    "sector": "Consumer Discretionary",
-   "shares": 1956471.0,
-   "officialWeight": 0.18947
+   "shares": 1964033.0,
+   "officialWeight": 0.188847
   },
   {
    "symbol": "ERIE",
-   "weight": 0.170995,
+   "weight": 0.170383,
    "name": "ERIE INDEMNITY CLASS A",
    "sector": "Financials",
-   "shares": 759384.0,
-   "officialWeight": 0.170995
-  },
-  {
-   "symbol": "M",
-   "weight": 0.154873,
-   "name": "MACYS",
-   "sector": "Consumer Discretionary",
-   "shares": 7720397.0,
-   "officialWeight": 0.154873
+   "shares": 761292.0,
+   "officialWeight": 0.168669
   },
   {
    "symbol": "NXST",
-   "weight": 0.147221,
+   "weight": 0.150627,
    "name": "NEXSTAR MEDIA GROUP",
    "sector": "Communication Services",
-   "shares": 848839.0,
-   "officialWeight": 0.147221
+   "shares": 852788.0,
+   "officialWeight": 0.151693
+  },
+  {
+   "symbol": "M",
+   "weight": 0.133442,
+   "name": "MACYS",
+   "sector": "Consumer Discretionary",
+   "shares": 7755128.0,
+   "officialWeight": 0.156274
   },
   {
    "symbol": "MSM",
-   "weight": 0.123563,
+   "weight": 0.129531,
    "name": "MSC INDUSTRIAL CLASS A",
    "sector": "Industrials",
-   "shares": 1346458.0,
-   "officialWeight": 0.123563
-  },
-  {
-   "symbol": "MTN",
-   "weight": 0.116901,
-   "name": "VAIL RESORTS",
-   "sector": "Consumer Discretionary",
-   "shares": 1047185.0,
-   "officialWeight": 0.116901
+   "shares": 1348073.0,
+   "officialWeight": 0.129994
   },
   {
    "symbol": "OZK",
-   "weight": 0.116706,
+   "weight": 0.114543,
    "name": "BANK OZK",
    "sector": "Financials",
-   "shares": 2972670.0,
-   "officialWeight": 0.116706
+   "shares": 2988794.0,
+   "officialWeight": 0.114792
+  },
+  {
+   "symbol": "MTN",
+   "weight": 0.113818,
+   "name": "VAIL RESORTS",
+   "sector": "Consumer Discretionary",
+   "shares": 1048460.0,
+   "officialWeight": 0.115272
   },
   {
    "symbol": "MUR",
-   "weight": 0.105428,
+   "weight": 0.10717,
    "name": "MURPHY OIL",
    "sector": "Energy",
-   "shares": 3949700.0,
-   "officialWeight": 0.105428
+   "shares": 3973345.0,
+   "officialWeight": 0.108081
   },
   {
    "symbol": "FHI",
-   "weight": 0.102996,
+   "weight": 0.104267,
    "name": "FEDERATED HERMES INC CLASS B",
    "sector": "Financials",
-   "shares": 2085644.0,
-   "officialWeight": 0.102996
-  },
-  {
-   "symbol": "MC",
-   "weight": 0.093478,
-   "name": "MOELIS CLASS A",
-   "sector": "Financials",
-   "shares": 2173793.0,
-   "officialWeight": 0.093478
+   "shares": 2098260.0,
+   "officialWeight": 0.104033
   },
   {
    "symbol": "CWEN",
-   "weight": 0.090067,
+   "weight": 0.093477,
    "name": "CLEARWAY ENERGY INC CLASS C",
    "sector": "Utilities",
-   "shares": 3557029.0,
-   "officialWeight": 0.090067
+   "shares": 3561364.0,
+   "officialWeight": 0.091951
   },
   {
-   "symbol": "RHI",
-   "weight": 0.089995,
-   "name": "ROBERT HALF INC",
-   "sector": "Industrials",
-   "shares": 2952212.0,
-   "officialWeight": 0.089995
+   "symbol": "MC",
+   "weight": 0.093147,
+   "name": "MOELIS CLASS A",
+   "sector": "Financials",
+   "shares": 2176428.0,
+   "officialWeight": 0.093431
   },
   {
    "symbol": "PAG",
-   "weight": 0.089759,
+   "weight": 0.089851,
    "name": "PENSKE AUTOMOTIVE GROUP VOTING INC",
    "sector": "Consumer Discretionary",
-   "shares": 518960.0,
-   "officialWeight": 0.089759
+   "shares": 522460.0,
+   "officialWeight": 0.090666
+  },
+  {
+   "symbol": "RHI",
+   "weight": 0.088806,
+   "name": "ROBERT HALF INC",
+   "sector": "Industrials",
+   "shares": 2955782.0,
+   "officialWeight": 0.086555
   },
   {
    "symbol": "KFY",
-   "weight": 0.088737,
+   "weight": 0.086984,
    "name": "KORN FERRY",
    "sector": "Industrials",
-   "shares": 1505793.0,
-   "officialWeight": 0.088737
+   "shares": 1507578.0,
+   "officialWeight": 0.08708
   },
   {
    "symbol": "CVBF",
-   "weight": 0.085425,
+   "weight": 0.083603,
    "name": "CVB FINANCIAL CORP",
    "sector": "Financials",
-   "shares": 4910216.0,
-   "officialWeight": 0.085425
-  },
-  {
-   "symbol": "GVMXX",
-   "weight": 0.084142,
-   "name": "SSC GOVERNMENT MM GVMXX",
-   "sector": "",
-   "shares": 103645914.41,
-   "officialWeight": 0.084142
+   "shares": 4916166.0,
+   "officialWeight": 0.084674
   },
   {
    "symbol": "IPAR",
-   "weight": 0.060235,
+   "weight": 0.060738,
    "name": "INTERPARFUMS INC",
    "sector": "Consumer Staples",
-   "shares": 533217.0,
-   "officialWeight": 0.060235
+   "shares": 538159.0,
+   "officialWeight": 0.060993
   },
   {
    "symbol": "APAM",
-   "weight": 0.059868,
+   "weight": 0.059967,
    "name": "ARTISAN PARTNERS ASSET MANAGEMENT",
    "sector": "Financials",
-   "shares": 2084943.0,
-   "officialWeight": 0.059868
+   "shares": 2087408.0,
+   "officialWeight": 0.060193
   },
   {
    "symbol": "BANR",
-   "weight": 0.056614,
+   "weight": 0.0557,
    "name": "BANNER CORP",
    "sector": "Financials",
-   "shares": 998518.0,
-   "officialWeight": 0.056614
+   "shares": 999708.0,
+   "officialWeight": 0.056037
   },
   {
    "symbol": "MZTI",
-   "weight": 0.052091,
+   "weight": 0.052332,
    "name": "MARZETTI",
    "sector": "Consumer Staples",
-   "shares": 570253.0,
-   "officialWeight": 0.052091
-  },
-  {
-   "symbol": "OFG",
-   "weight": 0.048539,
-   "name": "OFG BANCORP",
-   "sector": "Financials",
-   "shares": 1236876.0,
-   "officialWeight": 0.048539
+   "shares": 570933.0,
+   "officialWeight": 0.05264
   },
   {
    "symbol": "WU",
-   "weight": 0.04647,
+   "weight": 0.046563,
    "name": "WESTERN UNION",
    "sector": "Financials",
-   "shares": 9158606.0,
-   "officialWeight": 0.04647
+   "shares": 9169741.0,
+   "officialWeight": 0.046903
+  },
+  {
+   "symbol": "OFG",
+   "weight": 0.046425,
+   "name": "OFG BANCORP",
+   "sector": "Financials",
+   "shares": 1238321.0,
+   "officialWeight": 0.04745
   },
   {
    "symbol": "CHCO",
-   "weight": 0.04633,
+   "weight": 0.045926,
    "name": "CITY HOLDING",
    "sector": "Financials",
-   "shares": 413485.0,
-   "officialWeight": 0.04633
+   "shares": 413910.0,
+   "officialWeight": 0.046261
   },
   {
    "symbol": "CNS",
-   "weight": 0.046225,
+   "weight": 0.04577,
    "name": "COHEN & STEERS INC",
    "sector": "Financials",
-   "shares": 826537.0,
-   "officialWeight": 0.046225
+   "shares": 836608.0,
+   "officialWeight": 0.046528
   },
   {
    "symbol": "GABC",
-   "weight": 0.042664,
+   "weight": 0.042144,
    "name": "GERMAN AMERICAN BANCORP INC",
    "sector": "Financials",
-   "shares": 1101283.0,
-   "officialWeight": 0.042664
+   "shares": 1102558.0,
+   "officialWeight": 0.042553
   },
   {
    "symbol": "STBA",
-   "weight": 0.04163,
+   "weight": 0.041289,
    "name": "S AND T BANCORP INC",
    "sector": "Financials",
-   "shares": 1033237.0,
-   "officialWeight": 0.04163
+   "shares": 1034427.0,
+   "officialWeight": 0.041479
   },
   {
    "symbol": "NSP",
-   "weight": 0.041576,
+   "weight": 0.041283,
    "name": "INSPERITY",
    "sector": "Industrials",
-   "shares": 1048600.0,
-   "officialWeight": 0.041576
-  },
-  {
-   "symbol": "NBHC",
-   "weight": 0.038131,
-   "name": "NATIONAL BANK HOLDINGS CORP CLASS",
-   "sector": "Financials",
-   "shares": 1301105.0,
-   "officialWeight": 0.038131
+   "shares": 1062351.0,
+   "officialWeight": 0.041761
   },
   {
    "symbol": "AGM",
-   "weight": 0.037791,
+   "weight": 0.038574,
    "name": "FEDERAL AGRICULTURAL MORTGAGE NON",
    "sector": "Financials",
-   "shares": 271419.0,
-   "officialWeight": 0.037791
+   "shares": 275249.0,
+   "officialWeight": 0.038584
+  },
+  {
+   "symbol": "NBHC",
+   "weight": 0.036714,
+   "name": "NATIONAL BANK HOLDINGS CORP CLASS",
+   "sector": "Financials",
+   "shares": 1310979.0,
+   "officialWeight": 0.037558
   },
   {
    "symbol": "SRCE",
-   "weight": 0.036358,
+   "weight": 0.03651,
    "name": "1ST SOURCE",
    "sector": "Financials",
-   "shares": 521732.0,
-   "officialWeight": 0.036358
-  },
-  {
-   "symbol": "LKFN",
-   "weight": 0.035698,
-   "name": "LAKELAND FINANCIAL CORP",
-   "sector": "Financials",
-   "shares": 728748.0,
-   "officialWeight": 0.035698
+   "shares": 522327.0,
+   "officialWeight": 0.036669
   },
   {
    "symbol": "WEN",
-   "weight": 0.035072,
+   "weight": 0.03569,
    "name": "WENDYS",
    "sector": "Consumer Discretionary",
-   "shares": 4706041.0,
-   "officialWeight": 0.035072
+   "shares": 4711736.0,
+   "officialWeight": 0.035212
+  },
+  {
+   "symbol": "LKFN",
+   "weight": 0.035233,
+   "name": "LAKELAND FINANCIAL CORP",
+   "sector": "Financials",
+   "shares": 729598.0,
+   "officialWeight": 0.035462
   },
   {
    "symbol": "BKE",
-   "weight": 0.031916,
+   "weight": 0.030532,
    "name": "BUCKLE",
    "sector": "Consumer Discretionary",
-   "shares": 905840.0,
-   "officialWeight": 0.031916
+   "shares": 906945.0,
+   "officialWeight": 0.031677
+  },
+  {
+   "symbol": "GVMXX",
+   "weight": 0.027297,
+   "name": "SSC GOVERNMENT MM GVMXX",
+   "sector": "",
+   "shares": 33892740.71,
+   "officialWeight": 0.027562
   },
   {
    "symbol": "PFBC",
-   "weight": 0.025539,
+   "weight": 0.025206,
    "name": "PREFERRED BANK",
    "sector": "Financials",
-   "shares": 318088.0,
-   "officialWeight": 0.025539
+   "shares": 318428.0,
+   "officialWeight": 0.02555
   },
   {
    "symbol": "CNA",
-   "weight": 0.024886,
+   "weight": 0.024508,
    "name": "CNA FINANCIAL CORP",
    "sector": "Financials",
-   "shares": 635862.0,
-   "officialWeight": 0.024886
+   "shares": 636627.0,
+   "officialWeight": 0.024591
   },
   {
    "symbol": "FLO",
-   "weight": 0.024834,
+   "weight": 0.023365,
    "name": "FLOWERS FOODS INC",
    "sector": "Consumer Staples",
-   "shares": 6217483.0,
-   "officialWeight": 0.024834
+   "shares": 6225048.0,
+   "officialWeight": 0.023944
   },
   {
    "symbol": "CPF",
-   "weight": 0.022572,
+   "weight": 0.022158,
    "name": "CENTRAL PACIFIC FINANCIAL CORP",
    "sector": "Financials",
-   "shares": 750244.0,
-   "officialWeight": 0.022572
+   "shares": 751094.0,
+   "officialWeight": 0.022404
   },
   {
    "symbol": "HAFC",
-   "weight": 0.021836,
+   "weight": 0.021382,
    "name": "HANMI FINANCIAL CORP",
    "sector": "Financials",
-   "shares": 863199.0,
-   "officialWeight": 0.021836
-  },
-  {
-   "symbol": "USD",
-   "weight": 0.019858,
-   "name": "US DOLLAR",
-   "sector": "",
-   "shares": 24461100.97,
-   "officialWeight": 0.019858
+   "shares": 864219.0,
+   "officialWeight": 0.021674
   },
   {
    "symbol": "ORRF",
-   "weight": 0.019697,
+   "weight": 0.019385,
    "name": "ORRSTOWN FINANCIAL SERVICES INC",
    "sector": "Financials",
-   "shares": 582817.0,
-   "officialWeight": 0.019697
-  },
-  {
-   "symbol": "THFF",
-   "weight": 0.018741,
-   "name": "FIRST FINANCIAL CORPORATION CORP",
-   "sector": "Financials",
-   "shares": 311500.0,
-   "officialWeight": 0.018741
+   "shares": 583497.0,
+   "officialWeight": 0.019511
   },
   {
    "symbol": "IBCP",
-   "weight": 0.018587,
+   "weight": 0.018398,
    "name": "INDEPENDENT BANK CORP",
    "sector": "Financials",
-   "shares": 651000.0,
-   "officialWeight": 0.018587
+   "shares": 651765.0,
+   "officialWeight": 0.018519
+  },
+  {
+   "symbol": "THFF",
+   "weight": 0.018362,
+   "name": "FIRST FINANCIAL CORPORATION CORP",
+   "sector": "Financials",
+   "shares": 311840.0,
+   "officialWeight": 0.018644
+  },
+  {
+   "symbol": "USD",
+   "weight": 0.016628,
+   "name": "US DOLLAR",
+   "sector": "",
+   "shares": 20645538.9,
+   "officialWeight": 0.016789
   },
   {
    "symbol": "VRTS",
-   "weight": 0.016458,
+   "weight": 0.016201,
    "name": "VIRTUS INVESTMENT PARTNERS",
    "sector": "Financials",
-   "shares": 182657.0,
-   "officialWeight": 0.016458
+   "shares": 182827.0,
+   "officialWeight": 0.016377
   },
   {
    "symbol": "CCBG",
-   "weight": 0.01618,
+   "weight": 0.01595,
    "name": "CAPITAL CITY BANK INC",
    "sector": "Financials",
-   "shares": 399247.0,
-   "officialWeight": 0.01618
+   "shares": 399672.0,
+   "officialWeight": 0.016059
   },
   {
    "symbol": "EBF",
-   "weight": 0.011371,
+   "weight": 0.010896,
    "name": "ENNIS INC",
    "sector": "Industrials",
-   "shares": 700703.0,
-   "officialWeight": 0.011371
+   "shares": 701553.0,
+   "officialWeight": 0.010994
   },
   {
    "symbol": "OXM",
-   "weight": 0.008595,
+   "weight": 0.00819,
    "name": "OXFORD INDUSTRIES INC",
    "sector": "Consumer Discretionary",
-   "shares": 404733.0,
-   "officialWeight": 0.008595
+   "shares": 405158.0,
+   "officialWeight": 0.008405
   },
   {
    "symbol": "AMSF",
-   "weight": 0.008046,
+   "weight": 0.007851,
    "name": "AMERISAFE INC",
    "sector": "Financials",
-   "shares": 541268.0,
-   "officialWeight": 0.008046
+   "shares": 541863.0,
+   "officialWeight": 0.007971
   },
   {
    "symbol": "ETD",
-   "weight": 0.007103,
+   "weight": 0.006904,
    "name": "ETHAN ALLEN INTERIORS",
    "sector": "Consumer Discretionary",
-   "shares": 584844.0,
-   "officialWeight": 0.007103
+   "shares": 585524.0,
+   "officialWeight": 0.007256
   },
   {
    "symbol": "FAZ6",
    "weight": 0.0,
    "name": "S&P MID 400 EMINI DEC 26",
    "sector": "",
-   "shares": 12700.0,
+   "shares": 7200.0,
    "officialWeight": 0.0
   },
   {
@@ -820,7 +820,7 @@
    "weight": 0.0,
    "name": "DJIA MINI e-CBOT DEC 26",
    "sector": "",
-   "shares": 5090.0,
+   "shares": 2930.0,
    "officialWeight": 0.0
   }
  ]
