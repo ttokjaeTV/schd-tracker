@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script src="https://ttokjaetv.github.io/textsize-v1.js"></script>
 <title>SCHD 배당 트래커 · 똑재TV</title>
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -534,7 +535,7 @@ $('stats').innerHTML=S.map(([t,v,c,s,x])=>`<div class="stat"><span class="t">${t
       while(hi2-lo2>1){const mid=(lo2+hi2)>>1; (+new Date(sub[mid][0])<=t)?lo2=mid:hi2=mid;}
       const r=sub[lo2], cx=xS(r[0]); const c=document.getElementById('pcross'); c.setAttribute('x1',cx);c.setAttribute('x2',cx);c.setAttribute('visibility','visible');
       const tip=$('ptip'); tip.hidden=false; tip.innerHTML=`<b>${fmtD(r[0])}</b><br>주가 $${r[1].toFixed(2)}<br><span style="color:var(--up)">재투자 $${tr(r).toFixed(2)}</span>`;
-      const px=(cx/W)*b.width; tip.style.left=Math.min(px+10,b.width-130)+'px'; tip.style.top='8px';};
+      const bw=svg.clientWidth||b.width, px=(cx/W)*bw; tip.style.left=Math.min(px+10,bw-130)+'px'; tip.style.top='8px';};
     svg.onmouseleave=()=>{$('ptip').hidden=true;const c=document.getElementById('pcross');if(c)c.setAttribute('visibility','hidden');};
   }
   const preset=yrs=>{let from=rows[0][0];if(yrs){const d=new Date(last[0]);d.setFullYear(d.getFullYear()-yrs);from=d.toISOString().slice(0,10);}draw(from,last[0]);};
@@ -596,7 +597,7 @@ $('stats').innerHTML=S.map(([t,v,c,s,x])=>`<div class="stat"><span class="t">${t
       const r=sub[a], cx=xS(r[0]), c=document.getElementById('trcross'); c.setAttribute('x1',cx);c.setAttribute('x2',cx);c.setAttribute('visibility','visible');
       const tip=$('trtip'); tip.hidden=false;
       tip.innerHTML=`<b>${fmtD(r[0])}</b>`+T.map((tk,j)=>[tk,v(r,j+1)]).sort((p,q)=>q[1]-p[1]).map(([tk,x2])=>`<br><i style="background:${col(tk)}"></i>${tk===HERO?`<b>${tk} ${pct(x2,1)}</b>`:`${tk} ${pct(x2,1)}`}`).join('');
-      const px=cx/W*bb.width, w=tip.offsetWidth; tip.style.left=(px+12+w>bb.width?Math.max(0,px-12-w):px+12)+'px'; tip.style.top='8px';};
+      const bw=svg.clientWidth||bb.width, px=cx/W*bw, w=tip.offsetWidth; tip.style.left=(px+12+w>bw?Math.max(0,px-12-w):px+12)+'px'; tip.style.top='8px';};
     svg.onpointerleave=hide;
   }
   const press=b=>document.querySelectorAll('#trange button').forEach(x=>x.setAttribute('aria-pressed',x===b));
