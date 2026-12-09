@@ -530,5 +530,15 @@
   "fx": 1360.0,
   "source": "Schwab 공식",
   "added": "2026-10-03"
+ },
+ {
+  "ex": "2026-12-09",
+  "record": "2026-12-09",
+  "pay": "2026-12-14",
+  "amount": 0.2798,
+  "source": "Schwab 공식",
+  "close": null,
+  "fx": null,
+  "added": "2026-12-09"
  }
 ]

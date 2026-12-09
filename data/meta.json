@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "splits": [
   {
    "date": "2024-10-11",
@@ -52,10 +52,10 @@
  "official": {
   "source": "Schwab Asset Management SCHD 상품 페이지 (Yields)",
   "url": "https://www.schwabassetmanagement.com/products/schd",
-  "checked": "2026-12-04",
+  "checked": "2026-12-09",
   "sec_yield": {
-   "value": 0.0311,
-   "asOf": "2026-12-02"
+   "value": 0.0312,
+   "asOf": "2026-12-07"
   },
   "dist_yield_ttm": {
    "value": 0.0295,
